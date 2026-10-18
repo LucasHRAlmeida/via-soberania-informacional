@@ -10,7 +10,7 @@
   "target": {
     "repository": "LucasHRAlmeida/via-soberania-informacional",
     "purpose": "PWA offline-first",
-    "status": "initial-content-migration"
+    "status": "canonical-and-operational-migration"
   },
   "imports": [
     {
@@ -23,6 +23,72 @@
         "content/protocolos/checklist-evidencia.json"
       ],
       "transformation": "Separação de conteúdo editorial, dados estruturados e interface PWA."
+    },
+    {
+      "source_path": "soberania-informacional/docs/TESE.md",
+      "source_sha": "03f085c16834a1ab2025f3e8668014b3ad689fef",
+      "target": "content/canonical/TESE.md",
+      "transformation": "Cópia canônica sem alteração substantiva."
+    },
+    {
+      "source_path": "soberania-informacional/docs/PROTOCOLO-DE-EVIDENCIA.md",
+      "source_sha": "ccf9abac04701e2f1060cf6b09c466591db04d96",
+      "target": "content/canonical/PROTOCOLO-DE-EVIDENCIA.md",
+      "transformation": "Cópia canônica sem alteração substantiva."
+    },
+    {
+      "source_path": "soberania-informacional/docs/MODELO-REPRESENTACAO-ANPD.md",
+      "source_sha": "a10d43e0c913302cd36b7d9d374feafe97901c14",
+      "target": "content/canonical/MODELO-REPRESENTACAO-ANPD.md",
+      "transformation": "Cópia canônica sem alteração substantiva."
+    },
+    {
+      "source_path": "soberania-informacional/docs/ALICERCE.md",
+      "source_sha": "1aca3207ac574b57b7b9ddcdc906b361a466eb7e",
+      "target": "content/canonical/ALICERCE.md",
+      "transformation": "Cópia canônica com ajustes mínimos de referências internas."
+    },
+    {
+      "source_path": "soberania-informacional/docs/VALIDACAO-ALICERCE.md",
+      "source_sha": "5c29fb722f52a240a3cae6dccec389835268a28d",
+      "target": "content/canonical/VALIDACAO-ALICERCE.md",
+      "transformation": "Cópia canônica sem alteração substantiva."
+    },
+    {
+      "source_path": "soberania-informacional/docs/PROVENIENCIA-MANIFESTO.json",
+      "source_sha": "2b2db0ea610a7e0445faef9d74fa118a2d843cf7",
+      "target": "content/canonical/PROVENIENCIA-MANIFESTO.json",
+      "transformation": "Cópia canônica sem alteração substantiva."
+    },
+    {
+      "source_path": "soberania-informacional/soberania-cognitiva/index.html",
+      "source_sha": "1613a03b2061528ebc1c4ac017ede6bdc4516918",
+      "target": "content/soberania-cognitiva/README.md",
+      "transformation": "Extração de conteúdo para Markdown."
+    },
+    {
+      "source_path": "soberania-informacional/autonomia-operacional/CONTRATO-OPERACIONAL.md",
+      "source_sha": "b3c49ff0c14185ad3b59acf06dc3fe9365935daf",
+      "target": "content/autonomia-operacional/CONTRATO-OPERACIONAL.md",
+      "transformation": "Cópia com ajuste mínimo de referências internas."
+    },
+    {
+      "source_path": "soberania-informacional/autonomia-operacional/missoes.json",
+      "source_sha": "5878fca3a54c676438f1cec7c11891a15296547b",
+      "target": "content/autonomia-operacional/missoes.json",
+      "transformation": "Cópia canônica sem alteração substantiva."
+    },
+    {
+      "source_path": "soberania-informacional/autonomia-operacional/calculos.json",
+      "source_sha": "fcb9b067a82438e95e90438dfceee7d833c709ba",
+      "target": "content/autonomia-operacional/calculos.json",
+      "transformation": "Cópia canônica sem alteração substantiva."
+    },
+    {
+      "source_path": "soberania-informacional/autonomia-operacional/contribuicao.schema.json",
+      "source_sha": "27dde491ec91a73dc5ca78c14f4fb1a6fce75741",
+      "target": "content/autonomia-operacional/contribuicao.schema.json",
+      "transformation": "Cópia canônica sem alteração substantiva."
     }
   ]
 }
