@@ -1,0 +1,72 @@
+{
+  "id": "checklist-evidencia-v1",
+  "title": "Checklist de preservação de evidência",
+  "source": {
+    "repository": "LucasHRAlmeida/via-hub",
+    "path": "soberania-informacional/index.html",
+    "commit": "0e3904b3edc3db4552d6a47616a328a7ddd0cabd",
+    "branch": "main"
+  },
+  "items": [
+    {
+      "id": "data-hora",
+      "label": "Registrar data e hora do ocorrido",
+      "completed": false,
+      "note": ""
+    },
+    {
+      "id": "dominio",
+      "label": "Registrar domínio, aplicativo ou serviço envolvido",
+      "completed": false,
+      "note": ""
+    },
+    {
+      "id": "tela",
+      "label": "Preservar capturas de tela ou descrição fiel da interface",
+      "completed": false,
+      "note": ""
+    },
+    {
+      "id": "politica",
+      "label": "Salvar política de privacidade e termos aplicáveis",
+      "completed": false,
+      "note": ""
+    },
+    {
+      "id": "comunicacoes",
+      "label": "Preservar e-mails, mensagens e protocolos de atendimento",
+      "completed": false,
+      "note": ""
+    },
+    {
+      "id": "cobranca",
+      "label": "Registrar descritor de cobrança, valor e data, se aplicável",
+      "completed": false,
+      "note": ""
+    },
+    {
+      "id": "fatos",
+      "label": "Separar fatos observados de hipóteses e interpretações",
+      "completed": false,
+      "note": ""
+    },
+    {
+      "id": "responsaveis",
+      "label": "Identificar controlador, operador e canais de contato",
+      "completed": false,
+      "note": ""
+    },
+    {
+      "id": "pedidos",
+      "label": "Formular pedido específico, proporcional e rastreável",
+      "completed": false,
+      "note": ""
+    },
+    {
+      "id": "sensivel",
+      "label": "Remover dados sensíveis e informações desnecessárias antes de compartilhar",
+      "completed": false,
+      "note": ""
+    }
+  ]
+}

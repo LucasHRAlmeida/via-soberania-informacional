@@ -4,12 +4,25 @@
     "url": "https://github.com/LucasHRAlmeida/via-hub",
     "branch": "main",
     "path": "soberania-informacional",
-    "inspected_at": "2026-10-18"
+    "inspected_at": "2026-10-18",
+    "index_commit": "0e3904b3edc3db4552d6a47616a328a7ddd0cabd"
   },
   "target": {
     "repository": "LucasHRAlmeida/via-soberania-informacional",
     "purpose": "PWA offline-first",
-    "status": "scaffold"
+    "status": "initial-content-migration"
   },
-  "imports": []
+  "imports": [
+    {
+      "source_path": "soberania-informacional/index.html",
+      "source_commit": "0e3904b3edc3db4552d6a47616a328a7ddd0cabd",
+      "imported_at": "2026-10-18",
+      "targets": [
+        "content/tese/tese-soberania-informacional.md",
+        "content/protocolos/protocolo-cidadao.md",
+        "content/protocolos/checklist-evidencia.json"
+      ],
+      "transformation": "Separação de conteúdo editorial, dados estruturados e interface PWA."
+    }
+  ]
 }
