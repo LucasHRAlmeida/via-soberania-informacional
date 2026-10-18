@@ -1,0 +1,15 @@
+{
+  "source": {
+    "repository": "LucasHRAlmeida/via-hub",
+    "url": "https://github.com/LucasHRAlmeida/via-hub",
+    "branch": "main",
+    "path": "soberania-informacional",
+    "inspected_at": "2026-10-18"
+  },
+  "target": {
+    "repository": "LucasHRAlmeida/via-soberania-informacional",
+    "purpose": "PWA offline-first",
+    "status": "scaffold"
+  },
+  "imports": []
+}

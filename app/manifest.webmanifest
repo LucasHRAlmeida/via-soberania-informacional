@@ -1,0 +1,12 @@
+{
+  "name": "VIA Soberania Informacional",
+  "short_name": "VIA Soberania",
+  "description": "Ferramentas offline para autonomia informacional, documentação de evidências e protocolos de direitos digitais.",
+  "lang": "pt-BR",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#0b1f2a",
+  "theme_color": "#0b1f2a",
+  "icons": []
+}
